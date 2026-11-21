@@ -2,7 +2,7 @@
 	"schemaVersion": 1,
 	"id": "snow-real-magic-dense-flowers-compat",
 	"version": "${version}",
-	"name": "Snow Real magic Dense Flowers Compat",
+	"name": "Snow Real Magic Dense Flowers Compat",
 	"description": "This mod makes it possible to use both Dense Flowers and Snow Real Magic, making flowers look dense even if they're snow logged!",
 	"authors": [
 		"Fyoncle"

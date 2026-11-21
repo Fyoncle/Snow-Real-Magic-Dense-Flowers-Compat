@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "net.fyoncle.snowrealmagicdenseflowerscompat.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [],
+	"client": [
+		"client.SnowRealMagicDenseFlowersMixin",
+		"client.DenseFlowersOffsetGeneratorMixin"
+	],
+	"server": [],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

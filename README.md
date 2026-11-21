@@ -1,0 +1,1 @@
+This mod makes it possible to use both [Dense Flowers](https://modrinth.com/mod/dense-flowers) and [Snow Real Magic](https://modrinth.com/mod/snow-real-magic), making flowers look dense even if they're snow logged!
